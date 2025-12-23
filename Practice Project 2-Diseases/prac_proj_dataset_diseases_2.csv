@@ -1,0 +1,363 @@
+CaseID,Disease,City,Gender,Age,Severity,Hospitalized,Death,BodyTemperature,ReportedDate
+5001,Malaria,Mumbai,Female,32.0,Moderate,Yes,,100.4,2023-02-22
+5002,Malaria,Kolkata,Male,65.0,Moderate,No,Yes,,2023-10-07
+5003,Dengue,Chennai,Female,,Moderate,No,Yes,97.7,2023-04-21
+5004,Influenza,Hyderabad,Female,,Mild,Yes,,,2023-07-13
+5005,Zika,Kolkata,Male,6.0,Severe,Yes,Yes,,2023-02-10
+5006,Influenza,Chennai,Female,46.0,Severe,Yes,,102.8,2023-02-06
+5007,Hepatitis A,Pune,Female,82.0,Severe,Yes,Yes,,2023-01-29
+5008,Typhoid,Delhi,Male,,Moderate,No,,,2023-09-13
+5009,COVID-19,Kolkata,Female,,Critical,Yes,Yes,101.1,2023-07-05
+5010,Dengue,Delhi,Male,81.0,Critical,No,No,,2023-02-02
+5011,Hepatitis B,Bengaluru,Male,88.0,Severe,Yes,No,,2023-06-24
+5012,Dengue,Bengaluru,Male,65.0,Severe,Yes,Yes,100.0,2023-09-17
+5013,Hepatitis B,Jaipur,Male,,Critical,Yes,No,,2023-01-10
+5014,Cholera,Mumbai,Male,73.0,Mild,Yes,,103.1,2023-09-06
+5015,Hepatitis A,Jaipur,Male,,Moderate,Yes,,,2023-10-04
+5016,Hepatitis A,Jaipur,Female,16.0,Moderate,No,Yes,101.7,2023-02-02
+5017,Zika,Kolkata,Male,10.0,Moderate,Yes,No,97.6,2023-02-04
+5018,Typhoid,Ahmedabad,Male,70.0,Critical,No,No,98.5,2023-05-05
+5019,Tuberculosis,Hyderabad,Female,,Mild,Yes,No,102.8,2023-02-20
+5020,Cholera,Kolkata,Male,,Moderate,Yes,No,100.7,2023-08-05
+5021,Hepatitis A,Jaipur,Male,7.0,Mild,Yes,No,100.9,2023-05-02
+5022,Tuberculosis,Mumbai,Male,49.0,Critical,No,No,,2023-05-16
+5023,COVID-19,Kolkata,Female,28.0,Mild,Yes,Yes,101.7,2023-06-10
+5024,Dengue,Jaipur,Male,24.0,Mild,No,Yes,104.5,2023-05-01
+5025,Zika,Surat,Male,80.0,Critical,No,No,,2023-10-26
+5026,Cholera,Bengaluru,Female,,Critical,Yes,Yes,100.7,2023-06-11
+5027,Malaria,Jaipur,Male,,Moderate,Yes,Yes,100.0,2023-06-28
+5028,Hepatitis A,Jaipur,Female,79.0,Severe,Yes,No,97.9,2023-02-23
+5029,Hepatitis B,Chennai,Female,37.0,Severe,No,,100.9,2023-04-15
+5030,Malaria,Pune,Female,6.0,Severe,No,Yes,,2023-03-08
+5031,Hepatitis B,Mumbai,Male,10.0,Mild,Yes,No,,2023-07-09
+5032,Influenza,Mumbai,Female,27.0,Mild,No,,103.0,2023-07-01
+5033,COVID-19,Chennai,Female,4.0,Severe,Yes,No,98.3,2023-07-30
+5034,Tuberculosis,Mumbai,Female,29.0,Critical,No,Yes,98.8,2023-06-29
+5035,Tuberculosis,Hyderabad,Female,,Severe,No,,,2023-09-18
+5036,Dengue,Delhi,Female,,Mild,No,No,,2023-02-25
+5037,Tuberculosis,Surat,Male,50.0,Severe,No,Yes,101.2,2023-01-23
+5038,Influenza,Pune,Male,,Severe,No,,,2023-03-05
+5039,Influenza,Pune,Female,71.0,Moderate,No,,103.0,2023-08-04
+5040,Zika,Surat,Female,52.0,Severe,Yes,No,,2023-05-27
+5041,Hepatitis A,Ahmedabad,Female,87.0,Critical,Yes,No,,2023-03-28
+5042,Malaria,Kolkata,Female,29.0,Moderate,Yes,Yes,104.9,2023-01-13
+5043,Hepatitis A,Pune,Male,,Critical,Yes,Yes,102.2,2023-07-24
+5044,Malaria,Pune,Male,,Mild,Yes,Yes,,2023-10-13
+5045,Hepatitis B,Jaipur,Female,,Critical,No,No,99.1,2023-03-23
+5046,Typhoid,Jaipur,Female,81.0,Severe,Yes,,,2023-08-14
+5047,Influenza,Hyderabad,Male,18.0,Moderate,Yes,,,2023-07-16
+5048,Tuberculosis,Hyderabad,Female,54.0,Moderate,No,,104.6,2023-08-04
+5049,Zika,Pune,Female,,Severe,No,,103.0,2023-07-19
+5050,Hepatitis A,Kolkata,Female,,Mild,No,,,2023-07-19
+5051,COVID-19,Ahmedabad,Male,80.0,Critical,Yes,Yes,102.1,2023-10-16
+5052,Hepatitis A,Chennai,Male,,Severe,No,No,,2023-04-19
+5053,Typhoid,Pune,Female,,Mild,Yes,No,98.8,2023-10-04
+5054,Dengue,Mumbai,Male,26.0,Moderate,Yes,No,102.4,2023-05-03
+5055,Hepatitis A,Bengaluru,Female,22.0,Moderate,Yes,,,2023-06-09
+5056,Zika,Pune,Female,26.0,Moderate,No,,101.8,2023-02-22
+5057,Zika,Mumbai,Female,,Severe,No,Yes,,2023-02-05
+5058,Malaria,Pune,Female,,Moderate,Yes,,,2023-08-11
+5059,Zika,Jaipur,Female,,Severe,Yes,Yes,,2023-06-15
+5060,Cholera,Ahmedabad,Female,44.0,Critical,Yes,No,,2023-06-16
+5061,Influenza,Bengaluru,Female,72.0,Moderate,Yes,,100.3,2023-02-13
+5062,Hepatitis A,Ahmedabad,Female,3.0,Severe,No,,,2023-04-24
+5063,Hepatitis A,Jaipur,Female,,Severe,No,No,99.0,2023-08-21
+5064,Cholera,Hyderabad,Male,69.0,Moderate,No,No,,2023-04-21
+5065,Malaria,Kolkata,Female,,Moderate,Yes,,,2023-06-04
+5066,Dengue,Mumbai,Female,90.0,Critical,Yes,,,2023-02-22
+5067,Hepatitis A,Hyderabad,Male,,Critical,Yes,No,100.9,2023-02-28
+5068,COVID-19,Chennai,Female,11.0,Mild,No,,101.8,2023-10-13
+5069,Hepatitis B,Pune,Female,,Critical,Yes,,104.7,2023-06-06
+5070,Cholera,Kolkata,Female,85.0,Moderate,Yes,,97.6,2023-05-03
+5071,Tuberculosis,Ahmedabad,Female,38.0,Moderate,No,,103.9,2023-05-28
+5072,Cholera,Bengaluru,Male,55.0,Moderate,No,Yes,97.6,2023-03-18
+5073,Typhoid,Surat,Female,57.0,Critical,No,No,,2023-06-05
+5074,Hepatitis A,Delhi,Male,,Severe,Yes,Yes,104.7,2023-01-14
+5075,Typhoid,Surat,Male,,Critical,Yes,,,2023-05-23
+5076,Malaria,Ahmedabad,Female,,Severe,Yes,No,,2023-02-23
+5077,Typhoid,Pune,Male,59.0,Severe,No,Yes,,2023-05-10
+5078,Hepatitis B,Mumbai,Female,53.0,Moderate,No,,,2023-09-23
+5079,Dengue,Kolkata,Female,71.0,Severe,No,Yes,97.2,2023-08-13
+5080,COVID-19,Bengaluru,Male,,Mild,Yes,No,104.6,2023-04-26
+5081,Hepatitis A,Bengaluru,Female,,Critical,No,,98.2,2023-05-05
+5082,Zika,Jaipur,Male,,Critical,No,Yes,,2023-06-24
+5083,Zika,Surat,Female,,Critical,No,,,2023-06-26
+5084,Hepatitis A,Hyderabad,Male,90.0,Critical,No,Yes,,2023-04-30
+5085,Tuberculosis,Pune,Male,64.0,Moderate,No,Yes,,2023-09-15
+5086,Malaria,Jaipur,Female,2.0,Critical,Yes,No,,2023-03-21
+5087,Influenza,Surat,Female,84.0,Severe,No,No,,2023-10-01
+5088,Hepatitis B,Mumbai,Male,,Moderate,No,Yes,103.1,2023-02-16
+5089,Hepatitis A,Chennai,Female,4.0,Severe,No,No,100.0,2023-01-29
+5090,Cholera,Jaipur,Female,73.0,Moderate,Yes,,104.0,2023-03-31
+5091,Hepatitis A,Surat,Male,,Severe,No,,,2023-08-24
+5092,Typhoid,Jaipur,Male,,Severe,No,,,2023-10-28
+5093,Hepatitis A,Bengaluru,Male,,Mild,No,,,2023-05-02
+5094,Typhoid,Mumbai,Female,36.0,Mild,No,Yes,,2023-09-12
+5095,Cholera,Kolkata,Female,87.0,Mild,No,No,,2023-01-21
+5096,COVID-19,Delhi,Female,,Moderate,Yes,,,2023-04-13
+5097,Hepatitis B,Jaipur,Female,,Critical,No,Yes,100.7,2023-06-01
+5098,COVID-19,Kolkata,Female,,Mild,Yes,No,,2023-07-22
+5099,Influenza,Bengaluru,Female,,Mild,No,Yes,,2023-04-30
+5100,Zika,Kolkata,Male,,Severe,Yes,Yes,97.4,2023-07-29
+5101,Typhoid,Ahmedabad,Male,13.0,Moderate,No,No,,2023-07-18
+5102,Zika,Chennai,Female,84.0,Critical,No,Yes,102.5,2023-07-28
+5103,Hepatitis A,Ahmedabad,Male,47.0,Severe,No,Yes,100.2,2023-10-06
+5104,Malaria,Ahmedabad,Male,85.0,Mild,No,Yes,104.9,2023-01-26
+5105,Malaria,Jaipur,Male,76.0,Moderate,Yes,,97.0,2023-06-18
+5106,COVID-19,Jaipur,Female,23.0,Mild,Yes,No,103.3,2023-03-09
+5107,Zika,Hyderabad,Male,,Mild,No,,97.9,2023-03-06
+5108,Hepatitis A,Ahmedabad,Female,66.0,Critical,Yes,,,2023-09-15
+5109,Hepatitis A,Mumbai,Male,,Critical,No,,104.3,2023-02-25
+5110,Malaria,Hyderabad,Male,9.0,Severe,No,No,,2023-10-27
+5111,Hepatitis A,Jaipur,Female,13.0,Moderate,No,Yes,,2023-08-09
+5112,Tuberculosis,Pune,Male,,Severe,No,Yes,,2023-05-11
+5113,Malaria,Delhi,Male,,Mild,Yes,,,2023-07-10
+5114,Malaria,Pune,Female,,Mild,No,No,97.8,2023-05-28
+5115,COVID-19,Ahmedabad,Male,,Severe,No,,,2023-02-28
+5116,Hepatitis B,Surat,Male,,Mild,No,,,2023-04-03
+5117,Influenza,Mumbai,Male,,Mild,Yes,Yes,103.0,2023-03-14
+5118,Tuberculosis,Pune,Female,44.0,Severe,No,,101.8,2023-06-09
+5119,COVID-19,Chennai,Male,87.0,Severe,No,No,,2023-08-15
+5120,Typhoid,Kolkata,Male,,Mild,No,,102.3,2023-05-26
+5121,Cholera,Pune,Male,1.0,Severe,Yes,No,99.3,2023-04-19
+5122,Dengue,Ahmedabad,Female,23.0,Critical,Yes,,,2023-09-30
+5123,Malaria,Pune,Male,56.0,Critical,No,,,2023-02-09
+5124,Tuberculosis,Bengaluru,Male,52.0,Severe,No,,104.4,2023-03-29
+5125,Tuberculosis,Delhi,Male,,Mild,No,,,2023-07-22
+5126,COVID-19,Delhi,Male,68.0,Severe,Yes,Yes,,2023-06-29
+5127,Cholera,Chennai,Male,84.0,Moderate,No,,,2023-09-10
+5128,Zika,Surat,Female,,Moderate,Yes,No,,2023-08-14
+5129,Typhoid,Surat,Male,46.0,Severe,No,Yes,,2023-08-25
+5130,Malaria,Delhi,Female,60.0,Critical,Yes,No,101.8,2023-10-20
+5131,Dengue,Ahmedabad,Male,44.0,Moderate,Yes,,,2023-01-21
+5132,Hepatitis B,Jaipur,Male,,Severe,No,No,102.4,2023-07-18
+5133,Influenza,Delhi,Female,,Severe,Yes,No,97.7,2023-05-10
+5134,Influenza,Bengaluru,Female,17.0,Severe,No,,103.3,2023-10-14
+5135,Hepatitis B,Delhi,Female,,Mild,No,Yes,,2023-07-05
+5136,Hepatitis A,Kolkata,Male,18.0,Mild,Yes,,103.2,2023-06-01
+5137,Influenza,Surat,Male,,Moderate,Yes,,103.2,2023-03-25
+5138,Hepatitis A,Mumbai,Female,47.0,Critical,No,Yes,,2023-05-26
+5139,Hepatitis A,Kolkata,Female,,Critical,No,,101.2,2023-05-25
+5140,Cholera,Surat,Male,33.0,Critical,Yes,,103.8,2023-07-10
+5141,Typhoid,Delhi,Male,,Moderate,Yes,Yes,,2023-08-12
+5142,Dengue,Pune,Male,,Moderate,Yes,No,,2023-07-17
+5143,Malaria,Hyderabad,Male,18.0,Severe,Yes,,100.8,2023-08-30
+5144,Malaria,Mumbai,Female,28.0,Critical,No,Yes,99.4,2023-02-26
+5145,Cholera,Pune,Female,9.0,Critical,Yes,,101.1,2023-10-02
+5146,COVID-19,Bengaluru,Female,,Moderate,No,Yes,102.3,2023-10-20
+5147,Hepatitis B,Hyderabad,Male,68.0,Critical,Yes,,,2023-08-29
+5148,Typhoid,Mumbai,Female,,Moderate,No,Yes,,2023-02-23
+5149,COVID-19,Ahmedabad,Female,81.0,Moderate,No,Yes,99.3,2023-02-02
+5150,Cholera,Mumbai,Female,,Critical,Yes,,,2023-05-10
+5151,Dengue,Hyderabad,Female,,Critical,No,No,99.7,2023-07-24
+5152,Hepatitis A,Ahmedabad,Female,,Mild,Yes,No,101.8,2023-08-06
+5153,Hepatitis B,Bengaluru,Female,14.0,Severe,No,No,,2023-06-01
+5154,COVID-19,Ahmedabad,Female,58.0,Severe,No,,104.8,2023-08-11
+5155,Malaria,Pune,Female,66.0,Mild,No,Yes,98.0,2023-03-15
+5156,Influenza,Hyderabad,Female,73.0,Moderate,No,No,100.6,2023-08-19
+5157,Zika,Chennai,Female,,Severe,Yes,Yes,,2023-05-08
+5158,Hepatitis B,Pune,Male,,Critical,No,,,2023-04-20
+5159,Cholera,Delhi,Male,,Moderate,Yes,,,2023-08-16
+5160,Influenza,Delhi,Female,39.0,Moderate,Yes,Yes,104.9,2023-07-05
+5161,Cholera,Ahmedabad,Male,,Critical,Yes,,104.1,2023-10-10
+5162,Typhoid,Pune,Female,,Critical,Yes,Yes,104.8,2023-10-22
+5163,Hepatitis A,Ahmedabad,Female,17.0,Moderate,Yes,Yes,,2023-08-10
+5164,COVID-19,Chennai,Female,,Severe,No,Yes,,2023-02-10
+5165,COVID-19,Bengaluru,Male,65.0,Moderate,No,,97.3,2023-03-29
+5166,Malaria,Mumbai,Female,84.0,Critical,No,,,2023-01-16
+5167,Hepatitis A,Kolkata,Female,,Mild,Yes,No,,2023-01-31
+5168,Cholera,Hyderabad,Male,,Severe,Yes,No,101.1,2023-07-24
+5169,Influenza,Kolkata,Female,,Critical,Yes,Yes,,2023-05-07
+5170,Zika,Pune,Male,,Severe,Yes,No,,2023-04-08
+5171,Hepatitis A,Bengaluru,Female,3.0,Critical,No,Yes,,2023-09-16
+5172,Dengue,Mumbai,Female,,Severe,Yes,Yes,,2023-10-02
+5173,Influenza,Pune,Female,,Mild,Yes,No,101.4,2023-10-19
+5174,Tuberculosis,Jaipur,Female,,Mild,Yes,No,,2023-03-07
+5175,Hepatitis B,Hyderabad,Male,,Mild,Yes,Yes,,2023-01-24
+5176,Hepatitis B,Ahmedabad,Male,78.0,Severe,Yes,No,,2023-06-13
+5177,Zika,Hyderabad,Female,,Critical,No,No,,2023-01-09
+5178,Zika,Bengaluru,Male,,Severe,Yes,,,2023-10-24
+5179,COVID-19,Jaipur,Female,19.0,Mild,Yes,Yes,,2023-10-21
+5180,Tuberculosis,Chennai,Female,89.0,Critical,No,,102.8,2023-09-14
+5181,Hepatitis B,Kolkata,Female,,Critical,Yes,No,,2023-06-10
+5182,Hepatitis B,Hyderabad,Female,,Moderate,No,,,2023-05-07
+5183,Typhoid,Kolkata,Female,,Severe,No,No,,2023-10-14
+5184,Tuberculosis,Hyderabad,Male,38.0,Severe,No,No,,2023-02-10
+5185,Cholera,Kolkata,Female,,Moderate,Yes,Yes,97.4,2023-02-25
+5186,Cholera,Mumbai,Male,,Critical,Yes,Yes,104.7,2023-02-21
+5187,Tuberculosis,Ahmedabad,Female,84.0,Severe,No,,97.5,2023-06-14
+5188,Zika,Kolkata,Male,,Moderate,No,No,,2023-01-19
+5189,Dengue,Mumbai,Female,73.0,Severe,No,,,2023-05-26
+5190,COVID-19,Jaipur,Female,35.0,Mild,Yes,,,2023-06-19
+5191,COVID-19,Mumbai,Female,38.0,Moderate,No,,,2023-07-27
+5192,Malaria,Chennai,Male,,Moderate,No,No,,2023-01-04
+5193,Influenza,Bengaluru,Male,,Moderate,Yes,No,,2023-02-01
+5194,Hepatitis B,Bengaluru,Male,,Severe,Yes,Yes,,2023-04-24
+5195,Zika,Hyderabad,Female,,Moderate,Yes,,,2023-05-07
+5196,Malaria,Surat,Male,8.0,Moderate,No,,100.5,2023-03-26
+5197,Zika,Ahmedabad,Male,,Mild,Yes,,100.3,2023-08-21
+5198,Hepatitis B,Ahmedabad,Female,,Severe,Yes,,,2023-01-02
+5199,Influenza,Delhi,Male,,Mild,No,Yes,,2023-05-27
+5200,Influenza,Pune,Female,,Mild,Yes,,103.9,2023-10-04
+5201,COVID-19,Jaipur,Female,68.0,Moderate,Yes,No,,2023-01-02
+5202,Hepatitis B,Pune,Male,,Severe,No,Yes,104.5,2023-03-21
+5203,Dengue,Pune,Male,31.0,Mild,Yes,No,101.8,2023-02-21
+5204,Cholera,Mumbai,Female,57.0,Moderate,Yes,,104.9,2023-01-29
+5205,Zika,Hyderabad,Female,,Moderate,Yes,No,99.4,2023-09-24
+5206,Hepatitis B,Surat,Male,,Critical,No,,,2023-01-25
+5207,Tuberculosis,Pune,Male,,Moderate,No,Yes,,2023-10-03
+5208,COVID-19,Ahmedabad,Male,,Critical,Yes,No,98.9,2023-10-13
+5209,Influenza,Delhi,Female,48.0,Moderate,No,No,102.4,2023-01-27
+5210,Malaria,Kolkata,Male,62.0,Severe,Yes,Yes,104.5,2023-06-05
+5211,Hepatitis A,Kolkata,Male,51.0,Severe,No,No,,2023-05-25
+5212,Typhoid,Bengaluru,Female,,Critical,No,No,,2023-02-20
+5213,Influenza,Pune,Male,73.0,Moderate,No,,,2023-01-09
+5214,Typhoid,Chennai,Male,43.0,Critical,Yes,No,,2023-10-19
+5215,Typhoid,Ahmedabad,Female,59.0,Severe,Yes,,101.4,2023-03-28
+5216,Hepatitis B,Mumbai,Male,10.0,Mild,Yes,,98.9,2023-07-31
+5217,Dengue,Kolkata,Female,48.0,Critical,Yes,Yes,,2023-09-07
+5218,Dengue,Mumbai,Female,,Mild,No,Yes,97.9,2023-09-15
+5219,Hepatitis B,Chennai,Male,,Severe,No,Yes,,2023-05-17
+5220,Hepatitis A,Surat,Male,90.0,Severe,Yes,Yes,,2023-02-11
+5221,Hepatitis B,Ahmedabad,Male,82.0,Moderate,No,No,,2023-02-12
+5222,Zika,Delhi,Male,30.0,Critical,Yes,Yes,,2023-05-19
+5223,Hepatitis B,Surat,Male,,Mild,Yes,,103.6,2023-04-17
+5224,Typhoid,Chennai,Male,,Severe,Yes,,,2023-07-16
+5225,Dengue,Delhi,Female,30.0,Severe,No,Yes,,2023-07-23
+5226,Hepatitis A,Kolkata,Female,,Critical,No,Yes,,2023-04-06
+5227,Cholera,Delhi,Male,35.0,Critical,No,No,99.9,2023-03-20
+5228,Dengue,Bengaluru,Female,,Mild,Yes,Yes,,2023-03-09
+5229,Malaria,Mumbai,Male,46.0,Severe,Yes,No,100.3,2023-07-17
+5230,Hepatitis B,Kolkata,Male,,Moderate,No,No,99.1,2023-03-13
+5231,Malaria,Chennai,Female,,Severe,Yes,No,99.0,2023-09-05
+5232,Hepatitis A,Surat,Male,59.0,Moderate,Yes,No,,2023-06-05
+5233,Influenza,Ahmedabad,Female,56.0,Severe,Yes,No,,2023-06-14
+5234,Influenza,Bengaluru,Female,74.0,Severe,No,No,99.9,2023-07-12
+5235,Zika,Jaipur,Male,88.0,Critical,No,No,103.7,2023-04-18
+5236,Tuberculosis,Ahmedabad,Male,,Moderate,Yes,,,2023-05-10
+5237,Malaria,Ahmedabad,Female,,Critical,Yes,No,102.6,2023-10-06
+5238,Malaria,Kolkata,Female,22.0,Critical,No,Yes,,2023-06-19
+5239,Cholera,Jaipur,Male,,Critical,Yes,No,,2023-08-26
+5240,Malaria,Bengaluru,Female,11.0,Moderate,No,No,100.6,2023-06-28
+5241,Hepatitis B,Ahmedabad,Female,61.0,Critical,No,Yes,99.4,2023-08-20
+5242,Dengue,Hyderabad,Male,87.0,Moderate,Yes,,,2023-09-22
+5243,Hepatitis A,Kolkata,Female,81.0,Moderate,No,Yes,102.9,2023-08-10
+5244,Hepatitis A,Surat,Female,50.0,Moderate,No,,103.5,2023-04-16
+5245,Zika,Delhi,Male,,Moderate,Yes,No,,2023-08-23
+5246,Hepatitis B,Hyderabad,Female,,Mild,No,No,,2023-06-28
+5247,Zika,Surat,Male,87.0,Severe,Yes,No,,2023-03-02
+5248,COVID-19,Jaipur,Female,54.0,Critical,Yes,No,102.1,2023-08-05
+5249,Hepatitis B,Chennai,Female,37.0,Moderate,No,,,2023-06-11
+5250,Dengue,Ahmedabad,Male,,Critical,No,No,,2023-07-29
+5251,Hepatitis A,Chennai,Male,73.0,Moderate,Yes,No,,2023-05-30
+5252,COVID-19,Ahmedabad,Female,71.0,Mild,No,,103.6,2023-05-18
+5253,Hepatitis A,Jaipur,Male,55.0,Moderate,Yes,No,99.1,2023-06-02
+5254,Hepatitis A,Delhi,Male,,Critical,Yes,Yes,103.5,2023-03-26
+5255,Zika,Hyderabad,Female,77.0,Severe,No,,99.1,2023-05-30
+5256,COVID-19,Pune,Male,36.0,Moderate,Yes,,99.6,2023-05-08
+5257,Tuberculosis,Ahmedabad,Male,,Critical,No,Yes,102.1,2023-07-12
+5258,Tuberculosis,Jaipur,Female,,Critical,No,,97.0,2023-09-07
+5259,Hepatitis A,Hyderabad,Male,,Moderate,Yes,No,,2023-08-08
+5260,Influenza,Jaipur,Male,,Severe,Yes,Yes,,2023-01-25
+5261,Dengue,Delhi,Male,,Mild,Yes,,,2023-08-08
+5262,COVID-19,Bengaluru,Male,,Severe,No,,104.2,2023-02-12
+5263,Dengue,Pune,Female,90.0,Critical,Yes,Yes,98.7,2023-02-16
+5264,COVID-19,Surat,Male,,Mild,No,Yes,,2023-01-05
+5265,COVID-19,Ahmedabad,Male,,Mild,Yes,No,,2023-02-22
+5266,COVID-19,Pune,Male,83.0,Mild,Yes,,,2023-09-29
+5267,Influenza,Kolkata,Male,,Moderate,Yes,Yes,,2023-02-14
+5268,Influenza,Pune,Female,18.0,Severe,Yes,,,2023-02-13
+5269,Dengue,Bengaluru,Male,67.0,Critical,Yes,Yes,101.0,2023-06-01
+5270,Cholera,Ahmedabad,Male,68.0,Severe,Yes,No,,2023-06-12
+5271,Influenza,Jaipur,Male,61.0,Mild,Yes,Yes,99.1,2023-10-28
+5272,Dengue,Pune,Female,,Critical,Yes,,101.3,2023-07-25
+5273,Typhoid,Delhi,Female,11.0,Moderate,No,No,101.7,2023-10-02
+5274,Typhoid,Pune,Male,8.0,Mild,Yes,No,101.9,2023-08-11
+5275,Typhoid,Chennai,Male,2.0,Mild,No,No,,2023-03-25
+5276,COVID-19,Hyderabad,Male,35.0,Mild,No,No,,2023-06-21
+5277,Zika,Delhi,Female,,Mild,Yes,No,98.3,2023-09-13
+5278,Zika,Delhi,Male,66.0,Mild,Yes,Yes,,2023-01-07
+5279,COVID-19,Chennai,Male,,Moderate,Yes,No,,2023-06-14
+5280,Typhoid,Delhi,Female,16.0,Moderate,Yes,No,,2023-04-25
+5281,Typhoid,Bengaluru,Female,,Mild,Yes,No,,2023-07-08
+5282,Zika,Kolkata,Female,,Moderate,Yes,Yes,,2023-10-07
+5283,Dengue,Kolkata,Female,82.0,Severe,No,,102.8,2023-01-01
+5284,Cholera,Jaipur,Male,,Mild,No,Yes,97.4,2023-03-14
+5285,Hepatitis B,Pune,Female,59.0,Mild,Yes,,103.6,2023-09-16
+5286,Zika,Surat,Male,56.0,Moderate,No,No,,2023-05-30
+5287,Influenza,Hyderabad,Female,35.0,Mild,Yes,,97.9,2023-04-14
+5288,COVID-19,Ahmedabad,Female,,Mild,No,Yes,,2023-10-02
+5289,Typhoid,Delhi,Male,,Mild,No,Yes,97.7,2023-04-21
+5290,Influenza,Pune,Male,,Severe,Yes,No,103.8,2023-03-31
+5291,Malaria,Ahmedabad,Male,18.0,Mild,Yes,Yes,,2023-02-01
+5292,Influenza,Delhi,Female,10.0,Mild,No,Yes,,2023-04-12
+5293,Malaria,Mumbai,Female,7.0,Critical,No,Yes,,2023-07-22
+5294,COVID-19,Hyderabad,Male,,Severe,Yes,Yes,101.9,2023-08-17
+5295,Typhoid,Ahmedabad,Female,,Mild,No,No,98.1,2023-02-14
+5296,Hepatitis B,Kolkata,Male,,Critical,No,No,,2023-10-06
+5297,Tuberculosis,Bengaluru,Male,,Moderate,No,Yes,,2023-01-16
+5298,Hepatitis B,Hyderabad,Male,21.0,Moderate,No,,103.5,2023-05-04
+5299,Cholera,Surat,Female,46.0,Moderate,No,,102.6,2023-05-02
+5300,Influenza,Surat,Male,73.0,Critical,No,Yes,100.9,2023-10-05
+5301,Dengue,Kolkata,Male,,Mild,Yes,Yes,99.7,2023-06-19
+5302,Influenza,Mumbai,Male,19.0,Mild,No,Yes,,2023-09-27
+5303,Zika,Delhi,Female,,Moderate,No,,,2023-03-22
+5304,COVID-19,Jaipur,Female,29.0,Critical,No,Yes,98.4,2023-06-07
+5305,Zika,Pune,Male,,Moderate,Yes,No,98.1,2023-10-17
+5306,Cholera,Hyderabad,Female,22.0,Severe,Yes,No,98.7,2023-08-17
+5307,Influenza,Bengaluru,Male,1.0,Critical,No,Yes,,2023-08-13
+5308,Tuberculosis,Hyderabad,Female,,Moderate,No,Yes,103.4,2023-03-25
+5309,Typhoid,Mumbai,Female,34.0,Mild,Yes,No,98.3,2023-06-25
+5310,Hepatitis B,Delhi,Female,,Mild,Yes,,104.1,2023-08-09
+5311,Dengue,Delhi,Female,27.0,Critical,No,,99.3,2023-10-11
+5312,Malaria,Mumbai,Female,,Moderate,No,Yes,,2023-01-28
+5313,Zika,Ahmedabad,Male,13.0,Moderate,No,Yes,100.8,2023-03-29
+5314,Typhoid,Pune,Female,,Mild,No,Yes,,2023-10-06
+5315,Influenza,Chennai,Female,,Critical,No,Yes,103.7,2023-08-27
+5316,COVID-19,Delhi,Male,,Critical,Yes,No,,2023-04-27
+5317,Hepatitis B,Ahmedabad,Male,,Mild,Yes,,101.6,2023-07-22
+5318,Malaria,Ahmedabad,Male,22.0,Moderate,Yes,No,,2023-03-06
+5319,Cholera,Chennai,Female,41.0,Mild,No,,,2023-07-18
+5320,Hepatitis B,Ahmedabad,Male,,Mild,Yes,Yes,101.5,2023-08-01
+5321,Malaria,Surat,Male,,Critical,No,,,2023-05-16
+5322,Dengue,Chennai,Female,52.0,Critical,No,No,102.5,2023-01-20
+5323,Hepatitis A,Bengaluru,Female,,Severe,No,No,103.9,2023-06-09
+5324,Cholera,Chennai,Female,,Severe,Yes,Yes,,2023-08-02
+5325,Hepatitis A,Jaipur,Female,8.0,Mild,No,Yes,103.2,2023-06-09
+5326,COVID-19,Kolkata,Male,8.0,Mild,Yes,No,,2023-08-22
+5327,Influenza,Ahmedabad,Female,82.0,Mild,No,No,101.8,2023-05-04
+5328,Hepatitis A,Surat,Female,45.0,Severe,No,Yes,100.1,2023-02-16
+5329,Zika,Kolkata,Male,83.0,Moderate,No,,97.2,2023-05-18
+5330,Hepatitis A,Chennai,Male,77.0,Moderate,No,,,2023-05-10
+5331,Tuberculosis,Pune,Female,,Moderate,No,,,2023-08-27
+5332,Zika,Delhi,Male,,Severe,Yes,No,,2023-06-02
+5333,Influenza,Bengaluru,Female,,Moderate,Yes,Yes,,2023-03-18
+5334,Influenza,Chennai,Male,,Severe,No,No,100.1,2023-05-13
+5335,Zika,Surat,Male,44.0,Critical,No,Yes,103.7,2023-07-03
+5336,Typhoid,Delhi,Female,,Moderate,Yes,Yes,,2023-06-21
+5337,Tuberculosis,Hyderabad,Female,,Critical,No,Yes,103.9,2023-03-02
+5338,Hepatitis A,Kolkata,Male,,Severe,Yes,Yes,98.1,2023-07-31
+5339,Influenza,Pune,Female,,Moderate,No,No,102.0,2023-02-11
+5340,Influenza,Mumbai,Male,,Moderate,Yes,No,103.3,2023-03-28
+5341,COVID-19,Surat,Female,,Critical,No,No,97.0,2023-08-08
+5342,Influenza,Mumbai,Female,68.0,Mild,Yes,Yes,,2023-01-03
+5343,Typhoid,Chennai,Male,,Moderate,Yes,No,,2023-02-03
+5344,Hepatitis B,Surat,Female,56.0,Severe,No,Yes,,2023-09-08
+5345,Dengue,Kolkata,Male,17.0,Mild,Yes,Yes,99.9,2023-09-16
+5346,Tuberculosis,Bengaluru,Male,77.0,Mild,Yes,,,2023-01-11
+5347,Tuberculosis,Delhi,Female,61.0,Moderate,No,No,,2023-01-05
+5348,Zika,Surat,Male,54.0,Mild,Yes,Yes,101.0,2023-05-25
+5349,Typhoid,Jaipur,Male,,Severe,Yes,,101.0,2023-03-24
+5350,Hepatitis A,Hyderabad,Male,1.0,Mild,No,Yes,104.6,2023-02-26
+5158,Hepatitis B,Pune,Male,,Critical,No,,,2023-04-20
+5342,Influenza,Mumbai,Female,68.0,Mild,Yes,Yes,,2023-01-03
+5316,COVID-19,Delhi,Male,,Critical,Yes,No,,2023-04-27
+5235,Zika,Jaipur,Male,88.0,Critical,No,No,103.7,2023-04-18
+5156,Influenza,Hyderabad,Female,73.0,Moderate,No,No,100.6,2023-08-19
+5275,Typhoid,Chennai,Male,2.0,Mild,No,No,,2023-03-25
+5305,Zika,Pune,Male,,Moderate,Yes,No,98.1,2023-10-17
+5228,Dengue,Bengaluru,Female,,Mild,Yes,Yes,,2023-03-09
+5279,COVID-19,Chennai,Male,,Moderate,Yes,No,,2023-06-14
+5186,Cholera,Mumbai,Male,,Critical,Yes,Yes,104.7,2023-02-21
+5076,Malaria,Ahmedabad,Female,,Severe,Yes,No,,2023-02-23
+5125,Tuberculosis,Delhi,Male,,Mild,No,,,2023-07-22
